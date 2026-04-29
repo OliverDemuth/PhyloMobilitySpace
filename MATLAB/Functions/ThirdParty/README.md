@@ -1,5 +1,5 @@
 ## Third Party Functions
-This folder contains all third party functions (not written by myself) for the SFP data processing in MATLAB. 
+This folder contains all required third party functions (not written by myself) for the SFP data processing in MATLAB. 
 
 ### GIBBON
 This folder contains scripts from the open-source MATLAB toolbox GIBBON (The Geometry and Image-Based Bioengineering add-ON).
