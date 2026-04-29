@@ -2,7 +2,7 @@
 This folder contains all required third party functions (not written by myself) for the SFP data processing in MATLAB. 
 
 ### GIBBON
-This folder contains scripts from the open-source MATLAB toolbox GIBBON (The Geometry and Image-Based Bioengineering add-ON).
+This folder contains scripts from the open-source [MATLAB toolbox GIBBON](https://github.com/gibbonCode/GIBBON) (The Geometry and Image-Based Bioengineering add-ON).
 ### Lee et al. 2023 ROM
 This folder contains scripts by Erin Lee from her 2023 publication in Proceedings of the Royal Society B. 
 ### Icosphere
