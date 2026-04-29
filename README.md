@@ -1,9 +1,9 @@
 # PhyloMobilitySpace
 Comparative framework for the quantitative analysis of joint mobility data.
 
-This repository contains MATLAB code to transform *in*/*ex vivo* X-ray Reconstruction Of Moving Morphology (XROMM) data or *in silico* Range Of Motion (ROM) data into joint centred spherical frame projections and extract their spherical boundaries. These ROM boundaries, which represent a joints physiological constraints, are resampled at regular intervals and the resulting curve points of each respective ROM boundary (i.e., *X*, *Y* and *Z*) are subsequently aligned individually across all specimens using Elastic Shape Analysis on the sphere to establish homology. The aligned ROM boundaries are subsequently statistically analysed using Spherical Functional Principal Component Analysis (*sf*PCA) to quantify their principal modes of variations.
+This repository contains MATLAB code to transform *in*/*ex vivo* X-ray Reconstruction Of Moving Morphology (XROMM) data or *in silico* Range Of Motion (ROM) data into joint centred spherical frame projections (SFP) and extract their spherical boundaries. These ROM boundaries, which represent a joints physiological constraints, are resampled at regular intervals and the resulting curve points of each respective ROM boundary (i.e., *X*, *Y* and *Z*) are subsequently aligned individually across all specimens using Elastic Shape Analysis on the sphere to establish homology. The aligned ROM boundaries are subsequently statistically analysed using Spherical Functional Principal Component Analysis (*sf*PCA) to quantify their principal modes of variations.
 
-The variation among the *sf*PC data is then analysed in a phlogenetic and ecological framework using multivariate phylogenetic generalised least-squares (mvPGLS) in R.
+The variation among the *sf*PC data is then analysed in the phlogenetic and ecological framework, termed ***(Eco)PhyloMobilitySpace***, using multivariate phylogenetic generalised least-squares (mvPGLS) in R.
 
 ## Citation
 If you use this method, please cite this GitHub repository and the following papers:
