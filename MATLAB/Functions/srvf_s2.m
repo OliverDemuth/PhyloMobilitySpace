@@ -1,6 +1,6 @@
 function q = srvf_s2(X, nP)
 % SRVF_S2
-%   Square-root velocity function representation of curve on S2
+%   Square-root velocity function representation of a curve on S2
 %
 %   Input:
 %     X: [nP x 3] array of curve points on S2
@@ -10,7 +10,7 @@ function q = srvf_s2(X, nP)
 %     q: [nP x 3] SRVF on tangent bundle of S2
 %   
 %   Written by Oliver Demuth
-%   Last updated 28.04.2026 - Oliver Demuth
+%   Last updated 29.04.2026 - Oliver Demuth
 
     
 % discrete derivative (central differences)
