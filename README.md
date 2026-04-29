@@ -8,7 +8,7 @@ The variation among the *sf*PC data is then analysed in the phlogenetic and ecol
 ## Citation
 If you use this method, please cite this GitHub repository and the following papers:
 
-1. Demuth OE, Hutchinson JR, La Barbera V, Warner SE, Field DJ. 2025. [Soft tissue constraints on joint mobility in the avian shoulder](https://doi.org/10.1242/jeb.250952). J. Exp. Biol. 228(21), jeb250952.
+1. Demuth OE, Hutchinson JR, Kinney-Broderick G, Warner SE, Zariwala Z, Field DJ. In review. *Ex vivo* shoulder mobility reveals evolutionary variation in the avian flight stroke.
 2. Herbst EC, Eberhard EA, Hutchinson JR, Richards, C.T. 2022. [Spherical frame projections for visualising joint range of motion, and a complementary method to capture mobility data](https://doi.org/10.1111/joa.13717). J. Anat. 241, 1054–1065
 3. Herbst EC, Eberhard EA, Richards CT, Hutchinson, JR 2022. [In vivo and ex vivo range of motion in the fire salamander Salamandra salamandra](https://doi.org/10.1111/joa.13738). J. Anat. 241, 1066–1082.
 4. Moerman KM. 2018. [GIBBON: The Geometry and Image-Based Bioengineering add-On](https://doi.org/10.21105/joss.00506). J. Open Source Softw. 3(22), 506
