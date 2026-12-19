@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1224387483.svg)](https://doi.org/10.5281/zenodo.25403951)
+
 # PhyloMobilitySpace
 Comparative framework for the quantitative analysis of joint mobility data.
 
@@ -6,7 +8,7 @@ This repository contains MATLAB code to transform *in*/*ex vivo* X-ray Reconstru
 The variation among the *sf*PC data is then analysed in the phlogenetic and ecological framework, termed ***(Eco)PhyloMobilitySpace***, using multivariate phylogenetic generalised least-squares (mvPGLS) in R.
 
 ## Citation
-If you use this method, please cite this GitHub repository and the following papers:
+If you use this method, please cite this GitHub repository [![DOI](https://zenodo.org/badge/github/1224387483.svg)](https://doi.org/10.5281/zenodo.25403951) and the following papers:
 
 1. Demuth OE, Hutchinson JR, Kinney-Broderick G, Warner SE, Zariwala Z, Field DJ. In Press. [Evolutionary and ecological variation in joint mobility: insights into avian shoulder function](https://doi.org/10.1098/rspb.2026.2855). Proc. Biol. Sci.
 2. Herbst EC, Eberhard EA, Hutchinson JR, Richards, C.T. 2022. [Spherical frame projections for visualising joint range of motion, and a complementary method to capture mobility data](https://doi.org/10.1111/joa.13717). J. Anat. 241, 1054–1065
